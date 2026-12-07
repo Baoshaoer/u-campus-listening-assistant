@@ -1,0 +1,4 @@
+interface:
+  display_name: "u校园听力助手"
+  icon_small: "./assets/u-campus.png"
+  icon_large: "./assets/u-campus.png"
