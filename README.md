@@ -29,6 +29,6 @@
 
 ## 下载完整包
 
-完整 ZIP 含模型及 Windows 引擎，请在 [Releases](https://github.com/Baoshaoer/u-campus-listening-assistant/releases) 下载。
+完整 ZIP 含模型及 Windows 引擎，请在 [Releases]([下载最新完整包](https://github.com/Baoshaoer/U-/releases/latest)) 下载。
 
 1.1.3 ZIP SHA-256: D2D8FB2D9FD6E791F73D0CAC25AF4223C5938E7F0FE92289254EE1D42F1FDE22
