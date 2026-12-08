@@ -1,4 +1,7 @@
 # u校园听力助手
+使用方法：在edge浏览器上打开U校园的英语听力题目，然后让AI使用此skill就能给出答案。
+
+简单的安装方法点击[Releases](https://github.com/Baoshaoer/u-campus-listening-assistant/releases/latest)下载zip文件，然后将其发给Agent让其自己安装。
 
 供 AI Agent 使用的英语听力技能。它读取当前 U 校园题页的题目和选项，使用本地 Whisper 英语模型将录音转写为带时间戳的英文，再按题号给出选项和依据。
 
